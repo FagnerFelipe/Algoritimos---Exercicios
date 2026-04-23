@@ -55,12 +55,25 @@ for elemento in lista:
     if elemento % 2 == 0:
         print("valor par:", elemento)
 
-dinheiro = int(input("Digite um valor para converter em notas:"))
-moedas = [100,50,20,10,5,2]
-for moeda in moedas:
-    quantidade = int(dinheiro / moeda)
-    dinheiro = dinheiro % moeda
-    if quantidade != 0:
-     print(f"Quantidade de moedas de {moeda} é {quantidade}")    
+valor = 3
+if valor == 0:
+    print("Zero")
+if valor == 1:
+    print("UM")
+if valor == 2:
+    print("Dois")
+else:
+    print("Nenhum")
+
+match valor:
+    case 1:
+        print("UM")
+    case 2:
+        print("Dois")
+    case 3:
+        print("Trés")
+    
+
+
 print("#######################################")
 print("Estrutura de descisão")
